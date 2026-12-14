@@ -1,0 +1,3 @@
+# Single-package project — allow tsup/esbuild postinstall scripts.
+allowBuilds:
+  esbuild: true
